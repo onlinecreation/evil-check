@@ -1,1 +1,1 @@
-NSCameraUsageDescription = "To be able to scan barcodes";
+NSCameraUsageDescription = "EvilCheck uses the camera only to read the barcode of a food product. Images are processed on your device and are never stored or sent anywhere.";
