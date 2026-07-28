@@ -4,7 +4,7 @@ import vueTsEslintConfig from '@vue/eslint-config-typescript';
 
 export default [
   {
-    ignores: ['dist/**', 'android/**', 'ios/**', 'node_modules/**', 'coverage/**'],
+    ignores: ['dist/**', 'android/**', 'ios/**', 'node_modules/**', 'coverage/**', 'store/out/**'],
   },
   js.configs.recommended,
   // `essential` rather than `recommended`: the extra rules in `recommended` are
@@ -23,5 +23,21 @@ export default [
       eqeqeq: ['error', 'smart'],
       'prefer-const': 'error',
     },
+  },
+  {
+    // The store scripts are Node programs that drive a headless browser; they
+    // are not part of the app bundle and printing progress is the point.
+    files: ['store/**/*.mjs'],
+    languageOptions: {
+      globals: {
+        URL: 'readonly',
+        console: 'readonly',
+        document: 'readonly',
+        localStorage: 'readonly',
+        process: 'readonly',
+        setTimeout: 'readonly',
+      },
+    },
+    rules: { 'no-console': 'off' },
   },
 ];

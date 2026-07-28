@@ -1,0 +1,38 @@
+{
+  "code": "3760020507350",
+  "product_name": "Organic Green Lentils",
+  "generic_name": "Dried green lentils",
+  "brands": "Terre Vive",
+  "quantity": "500 g",
+  "image_front_url": "/fixture-images/lentils.png",
+  "nutriscore_grade": "a",
+  "environmental_score_grade": "a",
+  "nova_group": 1,
+  "additives_tags": [],
+  "allergens_tags": [],
+  "traces_tags": [
+    "en:gluten"
+  ],
+  "labels_tags": [
+    "en:organic",
+    "en:eu-organic",
+    "en:fairtrade-international"
+  ],
+  "ingredients_text": "Organic green lentils 100%.",
+  "ingredients_analysis_tags": [
+    "en:vegan",
+    "en:vegetarian",
+    "en:palm-oil-free"
+  ],
+  "origins_tags": [
+    "en:france"
+  ],
+  "environmental_score_data": {
+    "agribalyse": {
+      "co2_total": 0.86
+    }
+  },
+  "data_sources": "Producers, Contributors",
+  "product_name_fr": "Lentilles vertes bio",
+  "generic_name_fr": "Lentilles vertes sèches"
+}

@@ -1,0 +1,62 @@
+{
+  "$comment": "Copy for the store screenshots. One idea per slide; {em} marks the emphasised words.",
+  "slides": [
+    {
+      "id": "01-verdict",
+      "layout": "device-bottom",
+      "tone": "light",
+      "capture": "01-home",
+      "headline": {
+        "en": "Scan a barcode.\nGet the {em}verdict{/em}.",
+        "fr": "Scannez un code-barres.\nObtenez le {em}verdict{/em}."
+      }
+    },
+    {
+      "id": "02-red-flags",
+      "layout": "device-top",
+      "tone": "dark",
+      "capture": "02-evil",
+      "headline": {
+        "en": "Every {em}red flag{/em},\nin one look.",
+        "fr": "Tous les {em}points noirs{/em},\nen un coup d'œil."
+      }
+    },
+    {
+      "id": "03-halo",
+      "layout": "device-bottom",
+      "tone": "mint",
+      "capture": "03-angelic",
+      "headline": {
+        "en": "And the good stuff\ngets its {em}halo{/em}.",
+        "fr": "Et les bons produits\nont leur {em}auréole{/em}."
+      }
+    },
+    {
+      "id": "04-details",
+      "layout": "device-bottom",
+      "tone": "sand",
+      "capture": "04-mixed",
+      "headline": {
+        "en": "Additives, palm oil,\nallergens. {em}All of it{/em}.",
+        "fr": "Additifs, huile de palme,\nallergènes. {em}Tout y est{/em}."
+      }
+    },
+    {
+      "id": "05-facts",
+      "layout": "feature-wall",
+      "tone": "dark",
+      "headline": {
+        "en": "No account.\nNo tracking.\nJust the {em}facts{/em}.",
+        "fr": "Sans compte.\nSans pistage.\nJuste les {em}faits{/em}."
+      },
+      "features": {
+        "en": ["Nutri-Score", "Eco-Score", "NOVA processing", "Additives", "Palm oil", "Allergens", "Carbon footprint", "Origin"],
+        "fr": ["Nutri-Score", "Eco-Score", "Transformation NOVA", "Additifs", "Huile de palme", "Allergènes", "Empreinte carbone", "Origine"]
+      }
+    }
+  ],
+  "featureGraphic": {
+    "en": { "title": "EvilCheck", "subtitle": "How evil is your food?" },
+    "fr": { "title": "EvilCheck", "subtitle": "Le mal est-il dans votre assiette ?" }
+  }
+}

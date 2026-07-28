@@ -1,0 +1,33 @@
+{
+  "code": "5449000000996",
+  "product_name": "Sparkling Cola",
+  "generic_name": "Carbonated soft drink",
+  "brands": "Fizzco",
+  "quantity": "33 cl",
+  "image_front_url": "/fixture-images/cola.png",
+  "nutriscore_grade": "e",
+  "environmental_score_grade": "c",
+  "nova_group": 4,
+  "additives_tags": [
+    "en:e150d",
+    "en:e338"
+  ],
+  "allergens_tags": [],
+  "traces_tags": [],
+  "labels_tags": [],
+  "ingredients_text": "Carbonated water, sugar, colour: caramel E150d, acid: phosphoric acid, natural flavourings including caffeine.",
+  "ingredients_analysis_tags": [
+    "en:vegan",
+    "en:vegetarian",
+    "en:palm-oil-free"
+  ],
+  "origins_tags": [],
+  "environmental_score_data": {
+    "agribalyse": {
+      "co2_total": 0.41
+    }
+  },
+  "data_sources": "Producers, Contributors",
+  "product_name_fr": "Cola pétillant",
+  "generic_name_fr": "Boisson gazeuse sucrée"
+}

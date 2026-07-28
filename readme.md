@@ -6,7 +6,7 @@ A barcode scanner and a client for the [Open Food Facts](https://openfoodfacts.o
 iOS, built with Ionic + Vue + Capacitor.
 
 Scan a barcode (or type it), and EvilCheck tells you what is wrong with the product — ultra-processing,
-additives, palm oil, animal exploitation, a poor Nutri-Score or Green-Score — and what is right about it.
+additives, palm oil, animal exploitation, a poor Nutri-Score or Eco-Score — and what is right about it.
 No account, no analytics; nothing leaves the device except the barcode you look up.
 
 ## Getting started
