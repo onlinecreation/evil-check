@@ -46,7 +46,7 @@ WORKS WHEN YOUR SIGNAL DOES NOT
 Everything you scan is kept on your device, so your recent products stay readable underground, in a shop basement, or on a plane.
 
 NOTHING ABOUT YOU LEAVES YOUR PHONE
-No account. No analytics. No advertising. No tracking. The camera is used only to read a barcode; images are processed on your device and never stored or uploaded. The only thing EvilCheck sends is the barcode you look up.
+No account. No analytics. No advertising. No tracking. The camera is used only to read a barcode; images are processed on your device and never stored or uploaded. The only thing EvilCheck sends is the barcode you look up. Google's bundled scanning library also reports anonymous diagnostics about itself — never your images, never your history.
 
 POWERED BY OPEN FOOD FACTS
 Product data comes from Open Food Facts, a free, collaborative, open database maintained by tens of thousands of contributors. Found a mistake, or a product that is missing? EvilCheck links you straight to the page where you can fix or add it — a two-minute contribution that helps every shopper after you.
@@ -104,7 +104,7 @@ WORKS WHEN YOUR SIGNAL DOES NOT
 Everything you scan is kept on your device, so your recent products stay readable in a shop basement or on a plane.
 
 NOTHING ABOUT YOU LEAVES YOUR PHONE
-No account. No analytics. No advertising. No tracking. The camera is used only to read a barcode; images are processed on your device and never stored or uploaded. The only thing EvilCheck sends is the barcode you look up.
+No account. No analytics. No advertising. No tracking. The camera is used only to read a barcode; images are processed on your device and never stored or uploaded. The only thing EvilCheck sends is the barcode you look up. Google's bundled scanning library also reports anonymous diagnostics about itself — never your images, never your history.
 
 POWERED BY OPEN FOOD FACTS
 Product data comes from Open Food Facts, a free, collaborative, open database maintained by tens of thousands of contributors. Found a mistake, or a product that is missing? EvilCheck links you straight to the page where you can fix or add it.

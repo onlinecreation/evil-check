@@ -44,7 +44,7 @@ FUNCIONA CUANDO TU COBERTURA NO
 Todo lo que escaneas se guarda en tu dispositivo, así que tus últimos productos siguen consultables en un sótano o en un avión.
 
 NADA TUYO SALE DE TU TELÉFONO
-Sin cuenta. Sin analíticas. Sin publicidad. Sin rastreo. La cámara solo sirve para leer un código de barras; las imágenes se procesan en tu dispositivo y nunca se guardan ni se envían. Lo único que EvilCheck transmite es el código que consultas.
+Sin cuenta. Sin analíticas. Sin publicidad. Sin rastreo. La cámara solo sirve para leer un código de barras; las imágenes se procesan en tu dispositivo y nunca se guardan ni se envían. Lo único que EvilCheck transmite es el código que consultas. La biblioteca de lectura de Google envía además diagnósticos anónimos sobre sí misma: nunca tus imágenes ni tu historial.
 
 CON DATOS DE OPEN FOOD FACTS
 Los datos de producto vienen de Open Food Facts, una base de datos abierta, libre y colaborativa mantenida por decenas de miles de contribuidores. ¿Un error, o un producto que falta? EvilCheck te lleva directamente a la página para corregirlo o añadirlo.

@@ -46,7 +46,7 @@ FONCTIONNE MÊME SANS RÉSEAU
 Tout ce que vous scannez reste sur votre appareil : vos derniers produits restent consultables en sous-sol, dans une réserve de magasin ou en avion.
 
 RIEN DE VOUS NE QUITTE VOTRE TÉLÉPHONE
-Pas de compte. Pas de statistiques. Pas de publicité. Pas de pistage. La caméra sert uniquement à lire un code-barres ; les images sont traitées sur votre appareil, jamais stockées ni envoyées. La seule chose qu'EvilCheck transmet, c'est le code-barres que vous consultez.
+Pas de compte. Pas de statistiques. Pas de publicité. Pas de pistage. La caméra sert uniquement à lire un code-barres ; les images sont traitées sur votre appareil, jamais stockées ni envoyées. La seule chose qu'EvilCheck transmet, c'est le code-barres que vous consultez. La bibliothèque de lecture fournie par Google remonte en plus des diagnostics anonymes la concernant — jamais vos images, jamais votre historique.
 
 PROPULSÉ PAR OPEN FOOD FACTS
 Les données produits viennent d'Open Food Facts, une base ouverte, libre et collaborative alimentée par des dizaines de milliers de contributeurs. Une erreur, ou un produit absent ? EvilCheck vous emmène directement sur la page pour le corriger ou l'ajouter — deux minutes qui serviront à tous les consommateurs suivants.
@@ -104,7 +104,7 @@ FONCTIONNE MÊME SANS RÉSEAU
 Tout ce que vous scannez reste sur votre appareil : vos derniers produits restent consultables en sous-sol ou en avion.
 
 RIEN DE VOUS NE QUITTE VOTRE TÉLÉPHONE
-Pas de compte. Pas de statistiques. Pas de publicité. Pas de pistage. La caméra sert uniquement à lire un code-barres ; les images sont traitées sur votre appareil, jamais stockées ni envoyées. La seule chose qu'EvilCheck transmet, c'est le code-barres que vous consultez.
+Pas de compte. Pas de statistiques. Pas de publicité. Pas de pistage. La caméra sert uniquement à lire un code-barres ; les images sont traitées sur votre appareil, jamais stockées ni envoyées. La seule chose qu'EvilCheck transmet, c'est le code-barres que vous consultez. La bibliothèque de lecture fournie par Google remonte en plus des diagnostics anonymes la concernant — jamais vos images, jamais votre historique.
 
 PROPULSÉ PAR OPEN FOOD FACTS
 Les données produits viennent d'Open Food Facts, une base ouverte, libre et collaborative alimentée par des dizaines de milliers de contributeurs. Une erreur, ou un produit absent ? EvilCheck vous emmène directement sur la page pour le corriger ou l'ajouter.

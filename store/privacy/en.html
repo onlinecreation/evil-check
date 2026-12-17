@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EvilCheck — Privacy policy</title>
+<meta name="description" content="What EvilCheck processes, where it goes, and what never leaves your phone.">
+<style>
+  :root { color-scheme: light dark; --bg:#fff; --fg:#1a1a1a; --muted:#5a5a5a; --rule:#e3e3e3; --accent:#b3261e; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#121212; --fg:#ededed; --muted:#a6a6a6; --rule:#2c2c2c; --accent:#ff6b5e; } }
+  body { background:var(--bg); color:var(--fg); margin:0; padding:2rem 1rem 4rem;
+         font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; }
+  main { max-width:44rem; margin:0 auto; }
+  h1 { font-size:1.9rem; line-height:1.2; margin:0 0 .25rem; }
+  h2 { font-size:1.15rem; margin:2.25rem 0 .5rem; }
+  .updated { color:var(--muted); font-size:.9rem; margin:0 0 2rem; }
+  a { color:var(--accent); }
+  table { border-collapse:collapse; width:100%; margin:.75rem 0; font-size:.95rem; }
+  th, td { border:1px solid var(--rule); padding:.5rem .6rem; text-align:left; vertical-align:top; }
+  th { font-weight:600; }
+  code { font-size:.9em; }
+  footer { margin-top:3rem; padding-top:1rem; border-top:1px solid var(--rule); color:var(--muted); font-size:.9rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>EvilCheck privacy policy</h1>
+  <p class="updated">Last updated: 17 December 2026</p>
+
+  <p>EvilCheck reads a food barcode and shows what the <a href="https://world.openfoodfacts.org/">Open
+  Food Facts</a> database says about it. There is no account, no advertising and no analytics of our
+  own. This page lists, plainly, every piece of data that moves.</p>
+
+  <h2>Who is responsible</h2>
+  <p>OnlineCreation SARL, 61 rue du Château d'Eau, 33000 Bordeaux, France (company number
+  520 540 188 00031, VAT FR19520540188), publisher of the app. Publication director: Raphaël Renaudon.
+  Write to that postal address with any question about this policy.<!-- Add a public contact email here if you have one. --></p>
+
+  <h2>What stays on your device</h2>
+  <table>
+    <tr><th>Data</th><th>Why</th><th>How long</th></tr>
+    <tr>
+      <td>Camera frames</td>
+      <td>Finding a barcode. The analysis runs on the device, frame by frame.</td>
+      <td>Nothing is kept: frames are never stored and never uploaded, anywhere.</td>
+    </tr>
+    <tr>
+      <td>History of products you looked up (30 at most)</td>
+      <td>Letting you find a product you already scanned, including offline.</td>
+      <td>On the device, until you clear the app's data or uninstall it.</td>
+    </tr>
+    <tr>
+      <td>Cached product records</td>
+      <td>Showing a product without a connection, and not re-querying the API for nothing.</td>
+      <td>On the device, for 24 hours, then replaced.</td>
+    </tr>
+  </table>
+  <p>None of this reaches us: there is no server of ours to receive it.</p>
+
+  <h2>What leaves your device</h2>
+  <h3 style="font-size:1rem; margin:1.25rem 0 .25rem;">1. The barcode you look up, to Open Food Facts</h3>
+  <p>To show a product, the app asks the public Open Food Facts API
+  (<code>world.openfoodfacts.org</code>) for it. The request carries the barcode, the app's name and its
+  version number. It carries no identifier, no account and no history. Like any HTTP request, it exposes
+  your IP address to the server receiving it; Open Food Facts is the controller for that processing, as
+  described in their own <a href="https://world.openfoodfacts.org/privacy">privacy policy</a>. A barcode
+  identifies a product, not a person.</p>
+
+  <h3 style="font-size:1rem; margin:1.25rem 0 .25rem;">2. Barcode-scanner diagnostics, to Google</h3>
+  <p>Barcode reading is done by the <em>Google ML Kit Barcode Scanning</em> library bundled into the app.
+  Google documents what that library reports for its own purposes: device information (manufacturer,
+  model, OS version and build, available ML hardware accelerators), application information (package
+  name, app version), performance metrics, and a per-installation identifier that is not intended to
+  identify a user or a physical device. It is used for the library's diagnostics and usage analytics,
+  encrypted in transit, and not shared with third parties. Google's own description is at
+  <a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit Android data disclosure</a>.
+  No images, no barcodes and nothing from your history are part of it. Google provides no documented way
+  to switch it off; it is the cost of offline barcode recognition, and it is declared as such on the App
+  Store and Google Play listings.</p>
+
+  <h2>What EvilCheck does not do</h2>
+  <ul>
+    <li>No account, no sign-up, no password.</li>
+    <li>No advertising, no advertising identifier, no ad network.</li>
+    <li>No analytics or tracking for our benefit: we do not know how many products you scan, or which.</li>
+    <li>No selling, no commercial sharing: there is nothing to sell, because we hold nothing.</li>
+    <li>No location, contacts, health, payment or photo-library data is read.</li>
+  </ul>
+
+  <h2>Permissions</h2>
+  <p>The app asks for camera access, and nothing else. You may refuse: the app explains why scanning is
+  unavailable and lets you type the barcode instead. You can revoke access at any time in the system
+  settings without losing manual entry.</p>
+
+  <h2>Legal basis and your rights (GDPR)</h2>
+  <p>On-device processing rests on performing the service you asked for; camera access rests on your
+  consent, given through the system prompt and revocable at any time. The scanning library's diagnostics
+  rest on the legitimate interest in keeping a technical component working.</p>
+  <p>You have the rights of access, rectification, erasure, restriction, objection and portability. In
+  practice we hold no data about you: there is nothing on our side to disclose or delete. Local data is
+  removed by clearing the app's data or uninstalling it. For data processed by Open Food Facts or by
+  Google, contact those organisations. You may lodge a complaint with the French data protection
+  authority, the CNIL (<a href="https://www.cnil.fr/">cnil.fr</a>), or with your own national authority.</p>
+
+  <h2>Children</h2>
+  <p>EvilCheck is not directed at children under 13 and knowingly collects no data about them.</p>
+
+  <h2>Changes</h2>
+  <p>Any change to this policy will be published on this page with a new update date. Significant
+  changes will be mentioned in the app's release notes.</p>
+
+  <footer>
+    <p>Product data: <a href="https://world.openfoodfacts.org/">Open Food Facts</a>, under the ODbL
+    licence. Source code: <a href="https://github.com/onlinecreation/evil-check">github.com/onlinecreation/evil-check</a>.
+    <a href="/en/2-legal.html">Legal notice</a>.</p>
+  </footer>
+</main>
+</body>
+</html>

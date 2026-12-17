@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EvilCheck — Politique de confidentialité</title>
+<meta name="description" content="Quelles données EvilCheck traite, où elles vont, et ce qui reste sur votre téléphone.">
+<style>
+  :root { color-scheme: light dark; --bg:#fff; --fg:#1a1a1a; --muted:#5a5a5a; --rule:#e3e3e3; --accent:#b3261e; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#121212; --fg:#ededed; --muted:#a6a6a6; --rule:#2c2c2c; --accent:#ff6b5e; } }
+  body { background:var(--bg); color:var(--fg); margin:0; padding:2rem 1rem 4rem;
+         font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; }
+  main { max-width:44rem; margin:0 auto; }
+  h1 { font-size:1.9rem; line-height:1.2; margin:0 0 .25rem; }
+  h2 { font-size:1.15rem; margin:2.25rem 0 .5rem; }
+  .updated { color:var(--muted); font-size:.9rem; margin:0 0 2rem; }
+  a { color:var(--accent); }
+  table { border-collapse:collapse; width:100%; margin:.75rem 0; font-size:.95rem; }
+  th, td { border:1px solid var(--rule); padding:.5rem .6rem; text-align:left; vertical-align:top; }
+  th { font-weight:600; }
+  code { font-size:.9em; }
+  footer { margin-top:3rem; padding-top:1rem; border-top:1px solid var(--rule); color:var(--muted); font-size:.9rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Politique de confidentialité d'EvilCheck</h1>
+  <p class="updated">Dernière mise à jour : 17 décembre 2026</p>
+
+  <p>EvilCheck lit un code-barres alimentaire et affiche ce que la base <a href="https://world.openfoodfacts.org/">Open
+  Food Facts</a> en dit. L'application n'a ni compte, ni publicité, ni outil de mesure d'audience. Cette
+  page décrit, sans détour, les seules données qui circulent.</p>
+
+  <h2>Qui est responsable du traitement</h2>
+  <p>OnlineCreation SARL, 61 rue du Château d'Eau, 33000 Bordeaux, France (SIRET 520 540 188 00031,
+  TVA FR19520540188), éditeur de l'application. Directeur de la publication : Raphaël Renaudon.
+  Vous pouvez écrire à cette adresse postale pour toute question relative à cette politique.<!-- Ajoute ici une adresse e-mail de contact publique si tu en as une. --></p>
+
+  <h2>Ce qui reste sur votre appareil</h2>
+  <table>
+    <tr><th>Donnée</th><th>Pourquoi</th><th>Combien de temps</th></tr>
+    <tr>
+      <td>Images de la caméra</td>
+      <td>Détecter un code-barres. L'analyse est faite sur l'appareil, image par image.</td>
+      <td>Rien n'est enregistré : les images ne sont ni stockées ni envoyées, nulle part.</td>
+    </tr>
+    <tr>
+      <td>Historique des produits consultés (30 au maximum)</td>
+      <td>Vous permettre de retrouver un produit déjà scanné, y compris hors connexion.</td>
+      <td>Sur l'appareil, jusqu'à ce que vous effaciez les données de l'application ou la désinstalliez.</td>
+    </tr>
+    <tr>
+      <td>Cache des fiches produits</td>
+      <td>Afficher une fiche sans réseau et éviter de réinterroger l'API pour rien.</td>
+      <td>Sur l'appareil, 24 heures, puis remplacé.</td>
+    </tr>
+  </table>
+  <p>Ces données ne nous sont jamais transmises : nous n'avons aucun serveur qui les reçoive.</p>
+
+  <h2>Ce qui sort de votre appareil</h2>
+  <h3 style="font-size:1rem; margin:1.25rem 0 .25rem;">1. Le code-barres consulté, vers Open Food Facts</h3>
+  <p>Pour afficher une fiche, l'application demande le produit à l'API publique d'Open Food Facts
+  (<code>world.openfoodfacts.org</code>). La requête contient le code-barres, le nom de l'application et
+  son numéro de version. Elle ne contient ni identifiant, ni compte, ni historique. Comme toute requête
+  HTTP, elle expose votre adresse IP au serveur qui la reçoit : Open Food Facts est alors responsable de
+  ce traitement, décrit dans sa propre
+  <a href="https://world.openfoodfacts.org/privacy">politique de confidentialité</a>. Un code-barres
+  désigne un produit, pas une personne.</p>
+
+  <h3 style="font-size:1rem; margin:1.25rem 0 .25rem;">2. Les diagnostics du lecteur de codes-barres, vers Google</h3>
+  <p>La lecture des codes-barres s'appuie sur la bibliothèque <em>Google ML Kit Barcode Scanning</em>,
+  intégrée à l'application. Google documente les données qu'elle remonte pour son propre compte :
+  informations sur l'appareil (fabricant, modèle, version et build du système, accélérateurs matériels
+  disponibles), informations sur l'application (nom du paquet, version), mesures de performance et un
+  identifiant propre à l'installation, qui n'est pas destiné à identifier une personne ni un appareil.
+  Ces données servent au diagnostic et aux statistiques d'usage de la bibliothèque, sont chiffrées en
+  transit et ne sont pas transmises à des tiers. Le détail est publié par Google :
+  <a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit Android data disclosure</a>.
+  Aucune image, aucun code-barres et aucun élément de votre historique ne font partie de cette remontée.
+  Google n'offre pas de moyen documenté de la désactiver ; c'est le prix de la reconnaissance de
+  codes-barres hors ligne, et c'est déclaré comme tel dans les fiches App Store et Google Play.</p>
+
+  <h2>Ce qu'EvilCheck ne fait pas</h2>
+  <ul>
+    <li>Pas de compte, pas d'inscription, pas de mot de passe.</li>
+    <li>Pas de publicité, pas d'identifiant publicitaire, pas de régie.</li>
+    <li>Pas de mesure d'audience ni de traçage à notre profit : nous ne savons pas combien de produits
+    vous scannez, ni lesquels.</li>
+    <li>Aucune revente, aucun partage commercial : il n'y a rien à vendre, nous ne détenons rien.</li>
+    <li>Aucune donnée de localisation, de contact, de santé, de paiement ou de photothèque n'est lue.</li>
+  </ul>
+
+  <h2>Permissions</h2>
+  <p>L'application demande l'accès à la caméra, et rien d'autre. Vous pouvez refuser : l'application
+  l'explique et vous laisse saisir le code-barres au clavier. Vous pouvez révoquer l'accès à tout moment
+  dans les réglages du système, sans perdre l'usage de la saisie manuelle.</p>
+
+  <h2>Base légale et vos droits (RGPD)</h2>
+  <p>Le traitement effectué sur l'appareil repose sur l'exécution du service que vous demandez ; l'accès
+  à la caméra repose sur votre consentement, donné par la boîte de dialogue du système et révocable à
+  tout moment. Les diagnostics de la bibliothèque de lecture relèvent de l'intérêt légitime à maintenir
+  un composant technique en état de marche.</p>
+  <p>Vous disposez des droits d'accès, de rectification, d'effacement, de limitation, d'opposition et de
+  portabilité. Dans les faits, nous ne détenons aucune donnée vous concernant : il n'y a rien à vous
+  communiquer ni à effacer de notre côté. Les données locales s'effacent en supprimant les données de
+  l'application ou en la désinstallant. Pour les données traitées par Open Food Facts ou par Google,
+  adressez-vous à ces organismes. Vous pouvez introduire une réclamation auprès de la CNIL
+  (<a href="https://www.cnil.fr/">cnil.fr</a>).</p>
+
+  <h2>Enfants</h2>
+  <p>EvilCheck n'est pas destinée aux enfants de moins de 13 ans et ne collecte sciemment aucune donnée
+  les concernant.</p>
+
+  <h2>Modifications</h2>
+  <p>Toute modification de cette politique sera publiée sur cette page, avec une nouvelle date de mise à
+  jour. Les changements significatifs seront signalés dans les notes de version de l'application.</p>
+
+  <footer>
+    <p>Données produits : <a href="https://world.openfoodfacts.org/">Open Food Facts</a>, sous licence
+    ODbL. Code source : <a href="https://github.com/onlinecreation/evil-check">github.com/onlinecreation/evil-check</a>.
+    <a href="/fr/2-legal.html">Mentions légales</a>.</p>
+  </footer>
+</main>
+</body>
+</html>
