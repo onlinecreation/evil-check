@@ -4,6 +4,12 @@ Mis à jour le 17 décembre 2026, après lecture directe de la Play Console. Une
 fichier attribuait la disparition à un nom de package non enregistré : **c'était faux**, la Console le
 dément (voir § 2).
 
+> **État au 17 décembre 2026 : envoyé pour examen.** La release 100 (1.0.0), la fiche EN/FR,
+> la disponibilité « Publiée » et la nouvelle URL de confidentialité
+> (`https://evilcheck.onlc.fr/en/3-privacy.html`, en ligne avec le texte de `store/privacy/site/`)
+> sont parties ensemble. Le formulaire Sécurité des données a été rempli selon `RELEASE.md` § 5.
+> L'examen prend en général moins de sept jours.
+
 ---
 
 ## 1. La cause : l'app a été dépubliée depuis le compte, pas retirée par Google
@@ -89,8 +95,9 @@ un SDK. Une déclaration inexacte peut à elle seule entraîner un retrait. Donc
   déclarations, prête à publier. L'URL que la Console déclare aujourd'hui
   (`https://evilcheck.onlc.fr/en/2-legal.html`, vérifiée le 17 décembre 2026) est une page de mentions
   légales qui affirme « This app does not store nor send any data about the user », ce qui n'est plus
-  exact : publiez `store/privacy/en.html` sur ce site, puis remplacez l'URL dans *Contenu de
-  l'application → Règles de confidentialité* avant d'envoyer pour examen.
+  exact. **Fait le 17 décembre 2026** : la politique réécrite (`store/privacy/site/{en,fr}.html`)
+  est en ligne sur `/en/3-privacy.html` et `/fr/3-privacy.html`, et la Console pointe sur la version
+  anglaise.
 - `store/listings/*.md` : la phrase « la seule chose qu'EvilCheck transmet, c'est le code-barres » est
   nuancée dans les quatre langues, pour que la fiche, la politique et le formulaire disent la même
   chose.

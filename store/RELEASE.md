@@ -173,11 +173,10 @@ of the steps. The answers below go with the 1.0.0 release that brings it back.
   Play's taxonomy (it identifies a product, not a person) and there is no account to tie it to, so it is
   not declared — but it *is* described in the privacy policy, which is what matters for consistency.
 
-- **Privacy policy URL**: `https://evilcheck.onlc.fr/en/2-legal.html` is what the Console declares (checked 17 Dec 2026).
-  It is still online, but it is a *mentions légales* page whose only privacy sentence
-  ("This app does not store nor send any data about the user") is no longer true. Publish
-  `store/privacy/fr.html` and `store/privacy/en.html` first and point the listing at the new page —
-  a privacy policy that contradicts the Data safety form is itself grounds for removal.
+- **Privacy policy URL**: `https://evilcheck.onlc.fr/en/3-privacy.html` (French:
+  `/fr/3-privacy.html`), whose text is `store/privacy/site/{en,fr}.html`. It replaced the legal-notice
+  page the Console used to declare, which said the app sends no data. Keep the page in step with the
+  Data safety answers above — a policy that contradicts the form is itself grounds for removal.
 - **Content rating questionnaire**: everyone / PEGI 3. No violence, no user content, no purchases.
 - **Ads**: none.
 - **Target audience**: 13+ (avoids the extra Families-policy requirements; the app is not aimed at children).
