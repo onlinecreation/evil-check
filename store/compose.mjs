@@ -18,9 +18,13 @@ const HERE = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(HERE, '..');
 const CAPTURES = path.join(HERE, 'captures');
 const OUT = path.join(HERE, 'out');
-const CHROMIUM = process.env.CHROMIUM_PATH || '/opt/pw-browsers/chromium';
+// Browser: CHROMIUM_PATH if set, else the locally installed Google Chrome, else Playwright's own.
+const LAUNCH = process.env.CHROMIUM_PATH
+  ? { executablePath: process.env.CHROMIUM_PATH }
+  : { channel: process.env.PLAYWRIGHT_CHANNEL || 'chrome' };
 
-const LOCALES = ['en', 'fr'];
+// STORE_LOCALES=en regenerates English only and leaves the other languages untouched.
+const LOCALES = (process.env.STORE_LOCALES || 'en,fr').split(',').map((l) => l.trim()).filter(Boolean);
 
 /**
  * `capture` names the folder under store/captures/ to pull device shots from.
@@ -29,7 +33,8 @@ const LOCALES = ['en', 'fr'];
 const TARGETS = [
   { store: 'app-store', device: 'iphone-6.9', width: 1290, height: 2796, capture: 'phone' },
   { store: 'app-store', device: 'ipad-13', width: 2064, height: 2752, capture: 'tablet' },
-  { store: 'play-store', device: 'phone', width: 1290, height: 2796, capture: 'phone' },
+  // Google Play refuses screenshots longer than twice their width, so the Play phone set is 9:16.
+  { store: 'play-store', device: 'phone', width: 1080, height: 1920, capture: 'phone', deviceWidth: 0.64 },
   { store: 'play-store', device: 'tablet-10', width: 2064, height: 2752, capture: 'tablet' },
 ];
 
@@ -138,7 +143,7 @@ function slideHtml({ slide, locale, target, css, screenshot, logo }) {
     .device {
       flex: 1 1 auto;
       min-height: 0;
-      width: ${Math.round(target.width * 0.8)}px;
+      width: ${Math.round(target.width * (target.deviceWidth ?? 0.8))}px;
       display: flex;
       justify-content: center;
       align-items: flex-start;
@@ -225,8 +230,13 @@ async function main() {
   const logo = await dataUri(path.join(ROOT, 'src/assets/logo.png'));
   const icon = await dataUri(path.join(ROOT, 'resources/icon.png'));
 
-  await rm(OUT, { recursive: true, force: true });
-  const browser = await chromium.launch({ executablePath: CHROMIUM });
+  // Only clear what this run regenerates, so a single-locale run keeps the other languages.
+  for (const target of TARGETS) {
+    for (const locale of LOCALES) {
+      await rm(path.join(OUT, target.store, target.device, locale), { recursive: true, force: true });
+    }
+  }
+  const browser = await chromium.launch(LAUNCH);
 
   try {
     for (const target of TARGETS) {

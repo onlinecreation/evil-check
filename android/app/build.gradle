@@ -16,8 +16,24 @@ android {
             ignoreAssetsPattern = '!.svn:!.git:!.ds_store:!*.scc:.*:!CVS:!thumbs.db:!picasa.ini:!*~'
         }
     }
+    // Release signing comes from the environment only (see scripts/build-android-release.sh), so no
+    // keystore path or password is ever written to the repository. Without it the bundle is unsigned.
+    def releaseKeystore = System.getenv('EVILCHECK_KEYSTORE')
+    signingConfigs {
+        if (releaseKeystore) {
+            release {
+                storeFile file(releaseKeystore)
+                storePassword System.getenv('EVILCHECK_STORE_PASSWORD')
+                keyAlias System.getenv('EVILCHECK_KEY_ALIAS') ?: 'onlinecreation'
+                keyPassword System.getenv('EVILCHECK_KEY_PASSWORD') ?: System.getenv('EVILCHECK_STORE_PASSWORD')
+            }
+        }
+    }
     buildTypes {
         release {
+            if (releaseKeystore) {
+                signingConfig signingConfigs.release
+            }
             minifyEnabled false
             proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
         }

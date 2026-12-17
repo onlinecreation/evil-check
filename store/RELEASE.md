@@ -2,6 +2,14 @@
 
 Everything in this folder is ready to upload. Follow the steps in order; nothing here needs code changes.
 
+> **Google Play first — the app is unpublished.** As of 17 December 2026 the Play listing for
+> `fr.onlinecreation.evilcheck` returns a 404 because the app was set to *Unpublished* from the account
+> itself on 20 March 2026 (Play Console activity log). Google did not remove it, and the package name is
+> registered. Read **`store/PLAY-RECOVERY.md`**: publish the 1.0.0 bundle and set the app back to
+> *Published* in the same submission, because the 2023 build in production targets API 33 and is hidden
+> from most current phones. The iOS side is unaffected — EvilCheck 1.0.0 went live on the App Store on
+> 11 August 2026.
+
 - **Version**: 1.0.0
 - **iOS build**: `CURRENT_PROJECT_VERSION = 100`, `MARKETING_VERSION = 1.0.0`
 - **Android build**: `versionCode 100`, `versionName "1.0.0"`
@@ -74,7 +82,7 @@ Everything under [`out/`](out/) is final, at the exact pixel sizes the stores va
 ```
 out/app-store/iphone-6.9/{en,fr}/   1290x2796   5 screenshots   (required)
 out/app-store/ipad-13/{en,fr}/      2064x2752   5 screenshots   (required: the app is universal)
-out/play-store/phone/{en,fr}/       1290x2796   5 screenshots   (required, min 2)
+out/play-store/phone/{en,fr}/       1080x1920   5 screenshots   (required, min 2; Play refuses > 2:1)
 out/play-store/tablet-10/{en,fr}/   2064x2752   5 screenshots   (required for the tablet listing)
 out/play-store/listing/             feature graphic 1024x500 (en, fr) + icon 512x512
 ```
@@ -105,11 +113,18 @@ flag them.
 **Age rating**: 4+. No objectionable content, no user-generated content, no unrestricted web access
 (external links open in the system browser, which is fine).
 
-**App privacy — "Data Not Collected"**. Say no to every category. Justification, if asked:
+**App privacy** — *corrected: an earlier draft of this file said "Data Not Collected", which is wrong.*
+The iOS build bundles `GoogleMLKit/BarcodeScanning` 8.0.0, and Apple counts data collected by a bundled
+SDK as collected by the app. Declare **Diagnostics → Not linked to the user → App Functionality and
+Analytics**, and nothing else. This is edited in App Store Connect under *App Privacy* and does **not**
+need a new build, so it can be fixed on the live 1.0.0 listing today. Justification, if asked:
 
-> EvilCheck has no account system, no analytics and no advertising SDK. The only network request it
-> makes is a public, unauthenticated GET to the Open Food Facts API containing the barcode the user
-> looked up. Scan history and the product cache are stored on the device and never transmitted.
+> EvilCheck has no account system, no analytics of its own and no advertising SDK. The only network
+> request the app makes is a public, unauthenticated GET to the Open Food Facts API containing the
+> barcode the user looked up. Scan history and the product cache are stored on the device and never
+> transmitted. The bundled Google ML Kit barcode scanner reports its own diagnostics (device model, OS
+> build, package name, per-installation identifier) to Google; this is documented at
+> https://developers.google.com/ml-kit/android-data-disclosure and cannot be switched off.
 
 **Export compliance**: already answered in `Info.plist` via `ITSAppUsesNonExemptEncryption = false`, so
 App Store Connect will not ask on every build. The app uses only standard HTTPS.
@@ -135,8 +150,33 @@ Database License; attribution is displayed on every product page.
 
 ## 5. Google Play answers
 
-- **Data safety**: no data collected, no data shared. Data is not encrypted in transit *by the app* beyond
-  standard HTTPS, and there is no data deletion request flow because there is no account.
+**Before any of this**: the app is currently *Unpublished* — see `store/PLAY-RECOVERY.md` for the order
+of the steps. The answers below go with the 1.0.0 release that brings it back.
+
+- **Data safety** — *this replaces the "no data collected" answer an earlier draft of this file gave,
+  which was wrong.* The app itself collects nothing, but the bundled Google ML Kit barcode scanner
+  reports diagnostics to Google, and Play counts an SDK's collection as the app's own. Google documents
+  it at <https://developers.google.com/ml-kit/android-data-disclosure> and offers no opt-out, so declare:
+
+  | Section | Answer |
+  |---|---|
+  | Does your app collect or share any of the required user data types? | **Yes** |
+  | *App activity* | No |
+  | *App info and performance → Crash logs* | No |
+  | *App info and performance → Diagnostics* | **Collected**, not shared. Purpose: **App functionality** + **Analytics**. Not required (it cannot be turned off, so mark it as not optional for the user). Processed ephemerally: no. |
+  | *Device or other IDs* | **Collected**, not shared. Purpose: **Analytics**. ML Kit sends a per-installation identifier that is not meant to identify a user or a device. |
+  | *Personal info, Financial info, Health, Messages, Photos and videos, Audio, Files, Contacts, Calendar, Location* | No. Camera frames are read on the device by the scanner and never leave it; nothing is stored. |
+  | Is all data encrypted in transit? | **Yes** (HTTPS everywhere, including ML Kit's own reporting) |
+  | Can users request that data be deleted? | **No** — there is no account and nothing is kept server-side. The on-device history is cleared by clearing app data or uninstalling. |
+
+  The barcode you look up is sent to Open Food Facts to fetch the product. It is not a user data type in
+  Play's taxonomy (it identifies a product, not a person) and there is no account to tie it to, so it is
+  not declared — but it *is* described in the privacy policy, which is what matters for consistency.
+
+- **Privacy policy URL**: `https://evilcheck.onlc.fr/en/3-privacy.html` (French:
+  `/fr/3-privacy.html`), whose text is `store/privacy/site/{en,fr}.html`. It replaced the legal-notice
+  page the Console used to declare, which said the app sends no data. Keep the page in step with the
+  Data safety answers above — a policy that contradicts the form is itself grounds for removal.
 - **Content rating questionnaire**: everyone / PEGI 3. No violence, no user content, no purchases.
 - **Ads**: none.
 - **Target audience**: 13+ (avoids the extra Families-policy requirements; the app is not aimed at children).

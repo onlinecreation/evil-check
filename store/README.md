@@ -16,8 +16,12 @@ Everything needed to submit EvilCheck to the App Store and Google Play.
 Regenerating after a UI change:
 
 ```bash
-npm i -D playwright     # not a project dependency; only needed for these scripts
+npm i --no-save playwright   # not a project dependency; only needed for these scripts
 npm run build
 node store/capture.mjs
 node store/compose.mjs
 ```
+
+The scripts use the locally installed Google Chrome (`PLAYWRIGHT_CHANNEL`, default `chrome`), or the
+browser at `CHROMIUM_PATH` if set. `STORE_LOCALES=en` regenerates English only and leaves the other
+languages untouched.

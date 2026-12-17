@@ -21,7 +21,10 @@ const ROOT = path.resolve(HERE, '..');
 const DIST = path.join(ROOT, 'dist');
 const OUT = path.join(HERE, 'captures');
 
-const CHROMIUM = process.env.CHROMIUM_PATH || '/opt/pw-browsers/chromium';
+// Browser: CHROMIUM_PATH if set, else the locally installed Google Chrome, else Playwright's own.
+const LAUNCH = process.env.CHROMIUM_PATH
+  ? { executablePath: process.env.CHROMIUM_PATH }
+  : { channel: process.env.PLAYWRIGHT_CHANNEL || 'chrome' };
 
 /**
  * One entry per store screenshot family. The logical viewport times the scale
@@ -34,7 +37,8 @@ const DEVICES = [
   { id: 'tablet', viewport: { width: 1032, height: 1376 }, scale: 2, mobile: false },
 ];
 
-const LOCALES = ['en', 'fr'];
+// STORE_LOCALES=en regenerates English only and leaves the other languages untouched.
+const LOCALES = (process.env.STORE_LOCALES || 'en,fr').split(',').map((l) => l.trim()).filter(Boolean);
 
 const MIME = {
   '.html': 'text/html; charset=utf-8',
@@ -96,7 +100,7 @@ async function main() {
   const fixtures = await loadFixtures();
   const { server, port } = await serve();
   const base = `http://127.0.0.1:${port}`;
-  const browser = await chromium.launch({ executablePath: CHROMIUM });
+  const browser = await chromium.launch(LAUNCH);
 
   try {
     for (const device of DEVICES) {
