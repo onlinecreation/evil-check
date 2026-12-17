@@ -1,0 +1,1 @@
+Point your phone at a barcode and EvilCheck tells you how evil that food is: every red flag, every good point, Nutri-Score, Eco-Score and NOVA in one look. Version 1.0 is rebuilt from scratch, free, and doesn't want your email.

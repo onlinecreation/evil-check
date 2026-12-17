@@ -45,8 +45,8 @@ Saisissez-le à la main. Vous avez refusé l'accès à la caméra ? EvilCheck vo
 FONCTIONNE MÊME SANS RÉSEAU
 Tout ce que vous scannez reste sur votre appareil : vos derniers produits restent consultables en sous-sol, dans une réserve de magasin ou en avion.
 
-RIEN DE VOUS NE QUITTE VOTRE TÉLÉPHONE
-Pas de compte. Pas de statistiques. Pas de publicité. Pas de pistage. La caméra sert uniquement à lire un code-barres ; les images sont traitées sur votre appareil, jamais stockées ni envoyées. La seule chose qu'EvilCheck transmet, c'est le code-barres que vous consultez. La bibliothèque de lecture fournie par Google remonte en plus des diagnostics anonymes la concernant — jamais vos images, jamais votre historique.
+RESPECTUEUSE DE VOTRE VIE PRIVÉE
+Pas de compte. Pas de publicité. Pas de pistage, et aucune statistique de notre côté. La caméra sert uniquement à lire un code-barres ; les images sont traitées sur votre appareil, jamais stockées ni envoyées. La seule chose qu'EvilCheck transmet, c'est le code-barres que vous consultez. La bibliothèque de lecture fournie par Google remonte en plus des diagnostics anonymes la concernant — jamais vos images, jamais votre historique.
 
 PROPULSÉ PAR OPEN FOOD FACTS
 Les données produits viennent d'Open Food Facts, une base ouverte, libre et collaborative alimentée par des dizaines de milliers de contributeurs. Une erreur, ou un produit absent ? EvilCheck vous emmène directement sur la page pour le corriger ou l'ajouter — deux minutes qui serviront à tous les consommateurs suivants.
@@ -66,7 +66,7 @@ Une refonte complète.
 • Explications claires quand la caméra est refusée, quand vous êtes hors ligne, ou quand un produit n'est pas encore dans la base
 • Saisie manuelle du code-barres, avec validation
 • Recherche plus rapide : réponses bien plus légères et cache sur l'appareil
-• Mode sombre, tirer pour actualiser, et fiche produit redessinée
+• Mode sombre et fiche produit redessinée
 • Désormais en français, anglais, espagnol, néerlandais, allemand et italien
 ```
 
@@ -103,8 +103,8 @@ Saisissez-le à la main. Vous avez refusé l'accès à la caméra ? EvilCheck vo
 FONCTIONNE MÊME SANS RÉSEAU
 Tout ce que vous scannez reste sur votre appareil : vos derniers produits restent consultables en sous-sol ou en avion.
 
-RIEN DE VOUS NE QUITTE VOTRE TÉLÉPHONE
-Pas de compte. Pas de statistiques. Pas de publicité. Pas de pistage. La caméra sert uniquement à lire un code-barres ; les images sont traitées sur votre appareil, jamais stockées ni envoyées. La seule chose qu'EvilCheck transmet, c'est le code-barres que vous consultez. La bibliothèque de lecture fournie par Google remonte en plus des diagnostics anonymes la concernant — jamais vos images, jamais votre historique.
+RESPECTUEUSE DE VOTRE VIE PRIVÉE
+Pas de compte. Pas de publicité. Pas de pistage, et aucune statistique de notre côté. La caméra sert uniquement à lire un code-barres ; les images sont traitées sur votre appareil, jamais stockées ni envoyées. La seule chose qu'EvilCheck transmet, c'est le code-barres que vous consultez. La bibliothèque de lecture fournie par Google remonte en plus des diagnostics anonymes la concernant — jamais vos images, jamais votre historique.
 
 PROPULSÉ PAR OPEN FOOD FACTS
 Les données produits viennent d'Open Food Facts, une base ouverte, libre et collaborative alimentée par des dizaines de milliers de contributeurs. Une erreur, ou un produit absent ? EvilCheck vous emmène directement sur la page pour le corriger ou l'ajouter.

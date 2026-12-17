@@ -43,8 +43,8 @@ Typ hem met de hand. Cameratoegang geweigerd? EvilCheck zegt dat gewoon, en laat
 WERKT OOK ZONDER BEREIK
 Alles wat je scant blijft op je toestel staan, dus je laatste producten blijven leesbaar in een winkelkelder of in het vliegtuig.
 
-NIETS VAN JOU VERLAAT JE TELEFOON
-Geen account. Geen statistieken. Geen advertenties. Geen tracking. De camera wordt alleen gebruikt om een streepjescode te lezen; beelden worden op je toestel verwerkt en nooit bewaard of verstuurd. Het enige wat EvilCheck verstuurt is de streepjescode die je opzoekt. De scanbibliotheek van Google stuurt daarnaast anonieme diagnostiek over zichzelf — nooit je beelden, nooit je geschiedenis.
+PRIVACY VOOROP
+Geen account. Geen advertenties. Geen tracking, en geen eigen statistieken. De camera wordt alleen gebruikt om een streepjescode te lezen; beelden worden op je toestel verwerkt en nooit bewaard of verstuurd. Het enige wat EvilCheck verstuurt is de streepjescode die je opzoekt. De scanbibliotheek van Google stuurt daarnaast anonieme diagnostiek over zichzelf — nooit je beelden, nooit je geschiedenis.
 
 MOGELIJK GEMAAKT DOOR OPEN FOOD FACTS
 De productgegevens komen van Open Food Facts, een vrije, gezamenlijke, open database die door tienduizenden bijdragers wordt onderhouden. Een fout gezien, of ontbreekt een product? EvilCheck brengt je rechtstreeks naar de pagina om het te verbeteren of toe te voegen.

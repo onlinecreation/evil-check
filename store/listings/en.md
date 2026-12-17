@@ -45,8 +45,8 @@ Type it by hand. Refused the camera permission, or scanning a photo of a label? 
 WORKS WHEN YOUR SIGNAL DOES NOT
 Everything you scan is kept on your device, so your recent products stay readable underground, in a shop basement, or on a plane.
 
-NOTHING ABOUT YOU LEAVES YOUR PHONE
-No account. No analytics. No advertising. No tracking. The camera is used only to read a barcode; images are processed on your device and never stored or uploaded. The only thing EvilCheck sends is the barcode you look up. Google's bundled scanning library also reports anonymous diagnostics about itself — never your images, never your history.
+PRIVATE BY DESIGN
+No account. No ads. No tracking, and no analytics of our own. The camera is used only to read a barcode; images are processed on your device and never stored or uploaded. The only thing EvilCheck sends is the barcode you look up. Google's bundled scanning library also reports anonymous diagnostics about itself — never your images, never your history.
 
 POWERED BY OPEN FOOD FACTS
 Product data comes from Open Food Facts, a free, collaborative, open database maintained by tens of thousands of contributors. Found a mistake, or a product that is missing? EvilCheck links you straight to the page where you can fix or add it — a two-minute contribution that helps every shopper after you.
@@ -66,7 +66,7 @@ A complete rebuild.
 • Clear explanations when the camera permission is refused, when you are offline, or when a product is not in the database yet
 • Manual barcode entry with validation
 • Faster lookups: much smaller responses and on-device caching
-• Dark mode, pull to refresh, and a redesigned product page
+• Dark mode and a redesigned product page
 • Now in English, French, Spanish, Dutch, German and Italian
 ```
 
@@ -79,9 +79,9 @@ A complete rebuild.
 EvilCheck
 ```
 
-**Short description** (80 max) — 72
+**Short description** (80 max) — 73
 ```
-Scan a barcode and see how evil your food is. Free, private, no account.
+Food barcode scanner: Nutri-Score, additives, palm oil. Free, no account.
 ```
 
 **Full description** (4000 max)
@@ -103,8 +103,8 @@ Type it by hand. Refused the camera permission? EvilCheck says so plainly and le
 WORKS WHEN YOUR SIGNAL DOES NOT
 Everything you scan is kept on your device, so your recent products stay readable in a shop basement or on a plane.
 
-NOTHING ABOUT YOU LEAVES YOUR PHONE
-No account. No analytics. No advertising. No tracking. The camera is used only to read a barcode; images are processed on your device and never stored or uploaded. The only thing EvilCheck sends is the barcode you look up. Google's bundled scanning library also reports anonymous diagnostics about itself — never your images, never your history.
+PRIVATE BY DESIGN
+No account. No ads. No tracking, and no analytics of our own. The camera is used only to read a barcode; images are processed on your device and never stored or uploaded. The only thing EvilCheck sends is the barcode you look up. Google's bundled scanning library also reports anonymous diagnostics about itself — never your images, never your history.
 
 POWERED BY OPEN FOOD FACTS
 Product data comes from Open Food Facts, a free, collaborative, open database maintained by tens of thousands of contributors. Found a mistake, or a product that is missing? EvilCheck links you straight to the page where you can fix or add it.

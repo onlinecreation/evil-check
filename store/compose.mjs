@@ -18,9 +18,13 @@ const HERE = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(HERE, '..');
 const CAPTURES = path.join(HERE, 'captures');
 const OUT = path.join(HERE, 'out');
-const CHROMIUM = process.env.CHROMIUM_PATH || '/opt/pw-browsers/chromium';
+// Browser: CHROMIUM_PATH if set, else the locally installed Google Chrome, else Playwright's own.
+const LAUNCH = process.env.CHROMIUM_PATH
+  ? { executablePath: process.env.CHROMIUM_PATH }
+  : { channel: process.env.PLAYWRIGHT_CHANNEL || 'chrome' };
 
-const LOCALES = ['en', 'fr'];
+// STORE_LOCALES=en regenerates English only and leaves the other languages untouched.
+const LOCALES = (process.env.STORE_LOCALES || 'en,fr').split(',').map((l) => l.trim()).filter(Boolean);
 
 /**
  * `capture` names the folder under store/captures/ to pull device shots from.
@@ -225,8 +229,13 @@ async function main() {
   const logo = await dataUri(path.join(ROOT, 'src/assets/logo.png'));
   const icon = await dataUri(path.join(ROOT, 'resources/icon.png'));
 
-  await rm(OUT, { recursive: true, force: true });
-  const browser = await chromium.launch({ executablePath: CHROMIUM });
+  // Only clear what this run regenerates, so a single-locale run keeps the other languages.
+  for (const target of TARGETS) {
+    for (const locale of LOCALES) {
+      await rm(path.join(OUT, target.store, target.device, locale), { recursive: true, force: true });
+    }
+  }
+  const browser = await chromium.launch(LAUNCH);
 
   try {
     for (const target of TARGETS) {

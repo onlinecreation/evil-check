@@ -33,3 +33,5 @@ npm-debug.log*
 
 /.history
 OnlineCreation.keystore
+# brag video intermediates
+/brag-output/work/
