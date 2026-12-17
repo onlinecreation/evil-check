@@ -2,11 +2,13 @@
 
 Everything in this folder is ready to upload. Follow the steps in order; nothing here needs code changes.
 
-> **Google Play first — the listing was removed.** As of 17 December 2026 the Play listing for
-> `fr.onlinecreation.evilcheck` returns a global 404. Read **`store/PLAY-RECOVERY.md`** before doing
-> anything on Play: the app almost certainly needs its package name registered (the 30 September 2026
-> Android developer verification deadline) before a new release can be published at all. The iOS side
-> is unaffected — EvilCheck 1.0.0 went live on the App Store on 11 August 2026.
+> **Google Play first — the app is unpublished.** As of 17 December 2026 the Play listing for
+> `fr.onlinecreation.evilcheck` returns a 404 because the app was set to *Unpublished* from the account
+> itself on 20 March 2026 (Play Console activity log). Google did not remove it, and the package name is
+> registered. Read **`store/PLAY-RECOVERY.md`**: publish the 1.0.0 bundle and set the app back to
+> *Published* in the same submission, because the 2023 build in production targets API 33 and is hidden
+> from most current phones. The iOS side is unaffected — EvilCheck 1.0.0 went live on the App Store on
+> 11 August 2026.
 
 - **Version**: 1.0.0
 - **iOS build**: `CURRENT_PROJECT_VERSION = 100`, `MARKETING_VERSION = 1.0.0`
@@ -148,8 +150,8 @@ Database License; attribution is displayed on every product page.
 
 ## 5. Google Play answers
 
-**Before any of this**: the package name must be registered and the removal appealed — see
-`store/PLAY-RECOVERY.md`. The answers below are for the release you publish afterwards.
+**Before any of this**: the app is currently *Unpublished* — see `store/PLAY-RECOVERY.md` for the order
+of the steps. The answers below go with the 1.0.0 release that brings it back.
 
 - **Data safety** — *this replaces the "no data collected" answer an earlier draft of this file gave,
   which was wrong.* The app itself collects nothing, but the bundled Google ML Kit barcode scanner
