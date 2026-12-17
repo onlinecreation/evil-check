@@ -173,8 +173,8 @@ of the steps. The answers below go with the 1.0.0 release that brings it back.
   Play's taxonomy (it identifies a product, not a person) and there is no account to tie it to, so it is
   not declared — but it *is* described in the privacy policy, which is what matters for consistency.
 
-- **Privacy policy URL**: `https://evilcheck.onlinecreation.pro/fr/2-legal.html` is what the old listing
-  pointed at. It is still online, but it is a French *mentions légales* page whose only privacy sentence
+- **Privacy policy URL**: `https://evilcheck.onlc.fr/en/2-legal.html` is what the Console declares (checked 17 Dec 2026).
+  It is still online, but it is a *mentions légales* page whose only privacy sentence
   ("This app does not store nor send any data about the user") is no longer true. Publish
   `store/privacy/fr.html` and `store/privacy/en.html` first and point the listing at the new page —
   a privacy policy that contradicts the Data safety form is itself grounds for removal.

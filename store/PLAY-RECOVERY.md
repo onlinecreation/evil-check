@@ -86,9 +86,11 @@ un SDK. Une déclaration inexacte peut à elle seule entraîner un retrait. Donc
   réponse *App privacy* d'App Store Connect est corrigée de la même façon (Diagnostics, non liés à
   l'utilisateur).
 - `store/privacy/{fr,en}.html` : une vraie politique de confidentialité, cohérente avec ces
-  déclarations, prête à publier sur `evilcheck.onlinecreation.pro`. La page actuelle
-  (`/fr/2-legal.html`) est une page de mentions légales qui affirme « This app does not store nor send
-  any data about the user », ce qui n'est plus exact.
+  déclarations, prête à publier. L'URL que la Console déclare aujourd'hui
+  (`https://evilcheck.onlc.fr/en/2-legal.html`, vérifiée le 17 décembre 2026) est une page de mentions
+  légales qui affirme « This app does not store nor send any data about the user », ce qui n'est plus
+  exact : publiez `store/privacy/en.html` sur ce site, puis remplacez l'URL dans *Contenu de
+  l'application → Règles de confidentialité* avant d'envoyer pour examen.
 - `store/listings/*.md` : la phrase « la seule chose qu'EvilCheck transmet, c'est le code-barres » est
   nuancée dans les quatre langues, pour que la fiche, la politique et le formulaire disent la même
   chose.
