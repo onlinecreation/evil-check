@@ -82,7 +82,7 @@ Everything under [`out/`](out/) is final, at the exact pixel sizes the stores va
 ```
 out/app-store/iphone-6.9/{en,fr}/   1290x2796   5 screenshots   (required)
 out/app-store/ipad-13/{en,fr}/      2064x2752   5 screenshots   (required: the app is universal)
-out/play-store/phone/{en,fr}/       1290x2796   5 screenshots   (required, min 2)
+out/play-store/phone/{en,fr}/       1080x1920   5 screenshots   (required, min 2; Play refuses > 2:1)
 out/play-store/tablet-10/{en,fr}/   2064x2752   5 screenshots   (required for the tablet listing)
 out/play-store/listing/             feature graphic 1024x500 (en, fr) + icon 512x512
 ```

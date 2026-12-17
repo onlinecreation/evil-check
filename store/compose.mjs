@@ -33,7 +33,8 @@ const LOCALES = (process.env.STORE_LOCALES || 'en,fr').split(',').map((l) => l.t
 const TARGETS = [
   { store: 'app-store', device: 'iphone-6.9', width: 1290, height: 2796, capture: 'phone' },
   { store: 'app-store', device: 'ipad-13', width: 2064, height: 2752, capture: 'tablet' },
-  { store: 'play-store', device: 'phone', width: 1290, height: 2796, capture: 'phone' },
+  // Google Play refuses screenshots longer than twice their width, so the Play phone set is 9:16.
+  { store: 'play-store', device: 'phone', width: 1080, height: 1920, capture: 'phone', deviceWidth: 0.64 },
   { store: 'play-store', device: 'tablet-10', width: 2064, height: 2752, capture: 'tablet' },
 ];
 
@@ -142,7 +143,7 @@ function slideHtml({ slide, locale, target, css, screenshot, logo }) {
     .device {
       flex: 1 1 auto;
       min-height: 0;
-      width: ${Math.round(target.width * 0.8)}px;
+      width: ${Math.round(target.width * (target.deviceWidth ?? 0.8))}px;
       display: flex;
       justify-content: center;
       align-items: flex-start;
